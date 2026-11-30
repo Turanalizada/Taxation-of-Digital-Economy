@@ -1,8 +1,8 @@
 {
 "source": "https://www.taxes.gov.az/az/page/reqemsal-iqtisadiyyat-uzre-vergitutma",
 "checked": "2026-11-30",
-"changed": "2026-11-12",
-"hash": "9af7da0692652da4",
+"changed": "2026-11-30",
+"hash": "35baf28946ea31b0",
 "warnings": [],
 "params": [
   ["DOVRIYYE_HEDDI", 10000],
@@ -41,7 +41,9 @@
   [21, "OpenAI OpCo, LLC", "Amerika Birləşmiş Ştatları", "2026-09-01"],
   [22, "Spotify AB", "İsveç", "2026-10-01"],
   [23, "TikTok Pte. Ltd.", "Sinqapur", "2026-10-01"],
-  [24, "Appcharge Ltd.", "İsrail", "2026-11-01"]
+  [24, "Appcharge Ltd.", "İsrail", "2026-11-01"],
+  [25, "Microsoft Ireland Operations Limited", "İrlandiya", "2026-12-01"],
+  [26, "GoDaddy.com LLC", "Amerika Birləşmiş Ştatları", "2026-12-01"]
 ],
 "faq": [
   {"g": "I. Rəqəmsal xidmətlər üzrə ƏDV", "q": "Elektron ticarət qaydasında rəqəmsal xidmət göstərən qeyri-rezidentlər kimlərdir?", "a": "Qeyri-rezidentlər internet vasitəsilə rəqəmsal xidmətlər təqdim edən şəxslərdir.\nRəqəmsal xidmətlərə aşağıdakılar daxildir:\n- internet informasiya ehtiyatı vasitəsilə rəqəmsal xidmətlərin göstərilməsi;\n- elektron kitabların (e-book) təqdim edilməsi və ya yüklənməsi;\n- musiqinin təqdim edilməsi və ya yüklənməsi;\n- audio və video materialların təqdim edilməsi və ya yüklənməsi;\n- qrafik təsvirlərin təqdim edilməsi və ya yüklənməsi;\n- virtual oyunların təqdim edilməsi və ya yüklənməsi;\n- proqram təminatlarının təqdim edilməsi və ya yüklənməsi;\n- reklamların yerləşdirilməsi, yayımı və idarə olunması;\n- rəqəmsal mühitdə təqdim edilən digər analoji elektron xidmətlərin təqdim edilməsi.\nRəqəmsal xidmətlər internet üzərindən avtomatlaşdırılmış şəkildə və minimal insan müdaxiləsi ilə təqdim olunan xidmətlər hesab olunur.", "base": 0},
