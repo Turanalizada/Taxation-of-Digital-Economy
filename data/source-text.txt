@@ -38,6 +38,9 @@ Azərbaycan Respublikasında elektron qaydada uçota alınmış rəqəmsal xidm�
 | 24 | Appcharge Ltd. | İsrail | 01.11.2026
 | 25 | Microsoft Ireland Operations Limited | İrlandiya | 01.12.2026
 | 26 | GoDaddy.com LLC | Amerika Birləşmiş Ştatları | 01.12.2026
+| 27 | Facebook Payments International Limited | İrlandiya | 04.01.2027
+| 28 | Meta Platforms Technologies Ireland Limited | İrlandiya | 04.01.2027
+| 29 | Meta Platforms Ireland Limited | İrlandiya | 04.01.2027
 Qeydiyyata dair video təlimat
 Tax Registration of Non-Residents on the VAT Portal for E-Commerce
 İnteraktiv məlumat bazası
